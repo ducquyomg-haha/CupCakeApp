@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Cup Cake</string>
+    <string name="choose_flavor">Choose Flavor</string>
+    <string name="choose_pickup_date">Choose Pickup Date</string>
+    <string name="order_summary">Order Summary</string>
+</resources>
